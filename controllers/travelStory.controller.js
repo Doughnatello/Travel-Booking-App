@@ -155,7 +155,7 @@ export const deleteTravelStory = async (req, res, next) => {
     await travelStory.deleteOne({ _id: id, userId: userId })
 
     // Check if the image is not a placeholder before deleting
-    const placeholderImageUrl = `http://localhost:5000/assets/placeholderImage.png`
+    const placeholderImageUrl = `http://localhost:/assets/placeholderImage.png`
 
     // Extract the filename from the imageUrl
     const imageUrl = travelStory.imageUrl
